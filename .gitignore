@@ -1,11 +1,9 @@
-.vscode/
 .idea/
 
 resources/listings.csv
 resources/goDaddy
 resources/goDaddy.*
 
-.env
 *.env
 resources/localDev
 
@@ -33,3 +31,5 @@ vendor/
 resources/listings_mod.csv
 
 output.txt
+config.bat
+node_modules

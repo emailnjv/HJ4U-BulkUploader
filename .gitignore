@@ -1,9 +1,7 @@
-.vscode/
 .idea/
 
 resources/listings.csv
 
-.env
 *.env
 resources/localDev
 
@@ -28,3 +26,5 @@ output.txt
 
 /resources/
 !/resources/debugData
+config.bat
+node_modules
